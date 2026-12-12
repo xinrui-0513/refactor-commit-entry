@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """3 A.M. Refactor Commit Message entry: writes one line to /output/entry.txt."""
 import os
-NOTE = "3 a.m.: renamed 'data2' to what it actually was; tests pass, I pass out, nobody touch this until sunrise."
+NOTE = "3 a.m.: renamed data2, deleted 214 lines, tests pass — I now fear the version of me who wrote it."
 assert 1 <= len(NOTE) <= 160, "entry must be 1 to 160 characters"
 assert len(NOTE.split()) <= 25, "entry must be about 25 words"
 assert "3 a.m." in NOTE, "entry must read like a 3 a.m. commit"
